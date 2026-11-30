@@ -1,5 +1,8 @@
 # sui-token-vesting
 
+[![CI](https://github.com/bynextex/sui-token-vesting/actions/workflows/ci.yml/badge.svg)](https://github.com/bynextex/sui-token-vesting/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
+
 Move smart contract for linear token vesting on the Sui blockchain.
 
 Supports customizable vesting periods, cliff durations, and optional cancellation logic for token distributions.
