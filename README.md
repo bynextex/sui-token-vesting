@@ -5,7 +5,7 @@
 
 Move smart contract for linear token vesting on the Sui blockchain. Supports customizable vesting periods, cliff durations, and optional cancellation logic for token distributions.
 
-Sui blockchain uzerinde lineer token vesting akilli kontrati. Ozellestirilebilir hak edis sureleri, cliff (bekleme) suresi ve iptal edilebilirlik destegi sunar.
+Sui blockchain üzerinde lineer token vesting akıllı kontratı. Özelleştirilebilir hak ediş süreleri, cliff (bekleme) süresi ve iptal edilebilirlik desteği sunar.
 
 ## English Overview
 
@@ -15,13 +15,13 @@ Sui blockchain uzerinde lineer token vesting akilli kontrati. Ozellestirilebilir
 - Early revocation option: creator can reclaim unvested funds while beneficiary receives vested portion
 - On-chain events emitted for indexing: `VestingCreated`, `TokensClaimed`, `VestingCancelled`
 
-## Turkce Ozet
+## Türkçe Özet
 
-- Herhangi bir Sui coin turuyle (`Coin<T>`) uyumlu calisir
-- Blokzincir zaman damgasina dayali milisaniye hassasiyetinde surekli cozumleme
-- Belirlenen tarihe kadar kilit acilmasini onleyen opsiyonel cliff suresi
-- Erken iptal destegi: olusturucu hak edilmemis kismi geri alabilir, hak edilen miktar faydalaniciya aktarilir
-- Indeksleyiciler ve dApp arayuzleri icin zincir ici eventler: `VestingCreated`, `TokensClaimed`, `VestingCancelled`
+- Herhangi bir Sui coin türüyle (`Coin<T>`) uyumlu çalışır
+- Blokzincir zaman damgasına dayalı milisaniye hassasiyetinde sürekli çözümleme
+- Belirlenen tarihe kadar kilit açılmasını önleyen opsiyonel cliff süresi
+- Erken iptal desteği: oluşturucu hak edilmemiş kısmı geri alabilir, hak edilen miktar faydalanıcıya aktarılır
+- İndeksleyiciler ve dApp arayüzleri için zincir içi eventler: `VestingCreated`, `TokensClaimed`, `VestingCancelled`
 
 ## Contract Interface
 
