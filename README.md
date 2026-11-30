@@ -3,17 +3,25 @@
 [![CI](https://github.com/bynextex/sui-token-vesting/actions/workflows/ci.yml/badge.svg)](https://github.com/bynextex/sui-token-vesting/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
 
-Move smart contract for linear token vesting on the Sui blockchain.
+Move smart contract for linear token vesting on the Sui blockchain. Supports customizable vesting periods, cliff durations, and optional cancellation logic for token distributions.
 
-Supports customizable vesting periods, cliff durations, and optional cancellation logic for token distributions.
+Sui blockchain uzerinde lineer token vesting akilli kontrati. Ozellestirilebilir hak edis sureleri, cliff (bekleme) suresi ve iptal edilebilirlik destegi sunar.
 
-## Overview
+## English Overview
 
 - Compatible with any Sui coin type `Coin<T>`
 - Linear continuous token release based on on-chain timestamp
 - Optional cliff period where tokens remain fully locked
 - Early revocation option: creator can reclaim unvested funds while beneficiary receives vested portion
 - On-chain events emitted for indexing: `VestingCreated`, `TokensClaimed`, `VestingCancelled`
+
+## Turkce Ozet
+
+- Herhangi bir Sui coin turuyle (`Coin<T>`) uyumlu calisir
+- Blokzincir zaman damgasina dayali milisaniye hassasiyetinde surekli cozumleme
+- Belirlenen tarihe kadar kilit acilmasini onleyen opsiyonel cliff suresi
+- Erken iptal destegi: olusturucu hak edilmemis kismi geri alabilir, hak edilen miktar faydalaniciya aktarilir
+- Indeksleyiciler ve dApp arayuzleri icin zincir ici eventler: `VestingCreated`, `TokensClaimed`, `VestingCancelled`
 
 ## Contract Interface
 
